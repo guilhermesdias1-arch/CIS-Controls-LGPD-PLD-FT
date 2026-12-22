@@ -1,0 +1,6 @@
+{
+  "name": "GRC Lab — Avaliação de Maturidade CIS v8, LGPD e PLD/FT",
+  "description": "Case de portfólio/laboratório de avaliação de maturidade e conformidade regulatória utilizando CIS Controls v8 (1–18), LGPD (Lei 13.709/2018) e PLD/FT (Lei 9.613/1998 e normativos BCB/COAF).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
